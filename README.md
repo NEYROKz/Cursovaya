@@ -42,7 +42,7 @@ void quickSortHelper(int arr[], int left, int right) {
         while (arr[i] < pivot) i++;
         while (arr[j] > pivot) j--;
         if (i <= j) {
-            swap(arr[i], arr[arr[j]]); // Проверьте этот кусок, возможно должно быть swap(arr[i], arr[j])
+            swap(arr[i], arr[arr[j]]);
             i++; 
             j--;
         }
